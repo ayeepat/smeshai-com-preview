@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "true",
+  "installCommand": "true",
+  "outputDirectory": ".",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/checkout/:path*",
+      "destination": "https://smeshai.xyz/checkout/:path*",
+      "permanent": false
+    }
+  ]
+}
