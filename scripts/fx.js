@@ -34,7 +34,15 @@
       });
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
 
-    els.forEach(function (el) { io.observe(el); });
+    var viewportHeight = window.innerHeight;
+    els.forEach(function (el) {
+      if (el.getBoundingClientRect().top < viewportHeight) {
+        el.classList.add("is-in");
+        return;
+      }
+      io.observe(el);
+      el.classList.add("will-reveal");
+    });
   }
 
   function boot() { initNavShadow(); initReveal(); }

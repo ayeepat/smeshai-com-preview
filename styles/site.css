@@ -19,11 +19,9 @@ button { font-family: inherit; }
 h1, h2, h3 { text-wrap: balance; }
 p { text-wrap: pretty; }
 
-/* ---- reveal on scroll (fx.js) ------------------------------------------
-   Hidden state is gated on html.js + motion preference, so no-JS and
-   reduced-motion visitors always see the page fully rendered. */
+/* ---- reveal on scroll (fx.js) ------------------------------------------ */
 @media (prefers-reduced-motion: no-preference) {
-  .js [data-reveal] {
+  .js [data-reveal].will-reveal {
     opacity: 0;
     transform: translateY(18px);
     transition: opacity .65s var(--ease), transform .65s var(--ease);

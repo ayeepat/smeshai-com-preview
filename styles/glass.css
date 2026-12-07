@@ -275,7 +275,7 @@ body { background: transparent; }
 /* a fading wrapper would un-blur the glass inside it — slide these instead */
 @media (prefers-reduced-motion: no-preference) {
   .js .faq-list[data-reveal] { opacity: 1; }
-  .js [data-reveal] { transform: translateY(28px) scale(.985); }
+  .js [data-reveal].will-reveal { transform: translateY(28px) scale(.985); }
   .js [data-reveal].is-in { transform: none; }
   .js .safety-point[data-reveal].is-in { transform: rotate(-1deg); }
   .js .safety-point[data-reveal].is-in:nth-child(2) { transform: rotate(0.8deg); }
